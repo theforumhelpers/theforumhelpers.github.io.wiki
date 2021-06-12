@@ -1,0 +1,1 @@
+Welcome to the forumhelpers.github.io wiki. It is not currently used for much, but if you want to suggest something to be added to it, feel free to [open a discussion](https://github.com/theforumhelpers/theforumhelpers.github.io/discussions/new).
